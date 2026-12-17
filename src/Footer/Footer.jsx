@@ -54,7 +54,7 @@ const Footer = () => {
                 <div className='made'>
                     <span>Copyright © 2025 Bütün hüquqlar qorunur: artcenter </span>
                     <span>
-                        Developed by <a href="https://github.com/Sukurov" target='_blank'>Shukur</a>
+                        Developed by <a href="https://www.linkedin.com/in/sukurov-sukur/" target='_blank'>Shukur</a>
                     </span>
                 </div>
             </div>
